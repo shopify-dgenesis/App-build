@@ -1,0 +1,22 @@
+:root{--site-max-width:1300px;--site-space:clamp(44px,5vw,68px);--site-space-mobile:40px}
+
+/* Keep all banner content and artwork inside the shared site width. */
+#MainContent .section-48-hour-launch>.launch48 .launch48__container{width:min(calc(100% - 44px),var(--site-max-width));max-width:var(--site-max-width);min-height:clamp(560px,48vw,650px);margin-inline:auto}
+#MainContent .section-48-hour-launch>.launch48 .launch48__media-panel{right:0;max-width:650px;width:50%;height:100%}
+#MainContent .section-48-hour-launch>.launch48 .launch48__product-visual{inset:0;overflow:hidden}
+#MainContent .section-48-hour-launch>.launch48 .launch48__main-image{display:block;width:100%;height:100%;max-width:100%;object-fit:contain;object-position:center}
+
+/* Consistent vertical rhythm for homepage sections. */
+#howitworksmockup3,#whatsincludedmockup3,#whycustommockup3,
+#client-feedback-template--21371726692430__client_feedback_4VzBCG,
+#faqmockup3,#contactmockup3{padding-top:var(--site-space);padding-bottom:var(--site-space)}
+#howitworksmockup3 .process-cta-wrap{margin-top:52px;padding-bottom:0}
+
+/* Compact spacing for form and supporting pages. */
+.custom-project-cta{--cpc-padding-top:48px!important;--cpc-padding-bottom:48px!important}
+.project-inquiry{--pi-padding-top:40px!important;--pi-padding-bottom:40px!important}
+.custom-app-form-section{--caf-padding-top:36px!important;--caf-padding-bottom:44px!important}
+.why-talk-first{--wtf-padding-bottom:40px!important}.talk-first-cta{--talk-padding-bottom:40px!important}
+
+@media(max-width:989px){#MainContent .section-48-hour-launch>.launch48 .launch48__container{width:min(calc(100% - 32px),var(--site-max-width));min-height:auto}#MainContent .section-48-hour-launch>.launch48 .launch48__media-panel{width:100%;max-width:100%}}
+@media(max-width:749px){#howitworksmockup3,#whatsincludedmockup3,#whycustommockup3,#client-feedback-template--21371726692430__client_feedback_4VzBCG,#faqmockup3,#contactmockup3{padding-top:var(--site-space-mobile);padding-bottom:var(--site-space-mobile)}.custom-project-cta{--cpc-mobile-padding-top:28px!important;--cpc-mobile-padding-bottom:32px!important}.project-inquiry{--pi-mobile-padding-top:28px!important;--pi-mobile-padding-bottom:40px!important}.custom-app-form-section{--caf-padding-top-mobile:24px!important;--caf-padding-bottom-mobile:40px!important}}
