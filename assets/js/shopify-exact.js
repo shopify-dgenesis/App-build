@@ -304,9 +304,16 @@
       screens.forEach(
         function (screen, screenIndex) {
 
+          var isActive = screenIndex === index;
+
           screen.classList.toggle(
             'is-active',
-            screenIndex === index
+            isActive
+          );
+
+          screen.setAttribute(
+            'aria-hidden',
+            isActive ? 'false' : 'true'
           );
 
         }
@@ -547,6 +554,12 @@
             'is-passed',
             index < nearestIndex
           );
+
+          if (index === nearestIndex) {
+            step.setAttribute('aria-current', 'step');
+          } else {
+            step.removeAttribute('aria-current');
+          }
 
         }
       );

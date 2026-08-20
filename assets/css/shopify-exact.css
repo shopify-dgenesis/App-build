@@ -7935,6 +7935,188 @@ padding-bottom:0px;}
   --cfm-arrow: #67b7e8 !important;
 }
 
+/* ==========================================================
+   FINAL PROCESS SCROLL LAYOUT
+   Keep this block last so exported Shopify rules cannot
+   collapse the sticky two-column experience.
+   ========================================================== */
+#howitworksmockup3 {
+  overflow: visible;
+  --process-sticky-top: clamp(92px, 10vh, 124px);
+  --process-visual-height: clamp(310px, 27vw, 340px);
+  --process-step-height: clamp(210px, 24vh, 285px);
+}
+
+#howitworksmockup3 .process-shell {
+  display: grid;
+  position: relative;
+  isolation: isolate;
+  grid-template-areas: "visual copy";
+  grid-template-columns: minmax(360px, .94fr) minmax(420px, 1.06fr);
+  column-gap: clamp(42px, 5vw, 78px);
+  align-items: start;
+}
+
+#howitworksmockup3 .process-visual-wrap {
+  grid-area: visual;
+  display: grid;
+  position: sticky;
+  top: var(--process-sticky-top);
+  width: 100%;
+  height: var(--process-visual-height);
+  min-height: 0;
+  place-items: center;
+  align-self: start;
+  margin-bottom: clamp(72px, 8vh, 110px);
+}
+
+#howitworksmockup3 .process-visual {
+  display: grid;
+  place-items: center;
+  width: min(100%, 565px);
+  height: 100%;
+  max-width: 565px;
+  border-radius: 20px;
+  padding: clamp(8px, 1vw, 14px);
+}
+
+#howitworksmockup3 .screen-card {
+  inset: clamp(8px, 1vw, 14px);
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+
+#howitworksmockup3 .screen-card .mock-top {
+  display: none;
+}
+
+#howitworksmockup3 .screen-card-media {
+  display: grid;
+  place-items: center;
+  height: 100%;
+  width: 100%;
+  border-radius: 14px;
+  background: #07131e;
+}
+
+#howitworksmockup3 .screen-card-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  object-position: center;
+}
+
+#howitworksmockup3 .process-copy {
+  grid-area: copy;
+  padding-top: 0;
+}
+
+#howitworksmockup3 .process-list {
+  margin-top: clamp(48px, 7vh, 78px);
+}
+
+#howitworksmockup3 .process-step {
+  min-height: var(--process-step-height);
+  padding: 8px 0 clamp(58px, 8vh, 94px) 72px;
+}
+
+#howitworksmockup3 .screen-card.is-active {
+  z-index: 2;
+}
+
+/* The CTA begins only after the sticky grid has fully released. */
+#howitworksmockup3 .process-cta-wrap {
+  position: relative;
+  z-index: 10;
+  margin-top: clamp(54px, 6vh, 78px);
+  padding-top: 0;
+  background: transparent;
+}
+
+@media screen and (min-width: 768px) and (max-width: 1100px) {
+  #howitworksmockup3 .process-container {
+    width: min(calc(100% - 32px), var(--process-max-width));
+  }
+
+  #howitworksmockup3 .process-shell {
+    grid-template-areas: "visual copy";
+    grid-template-columns: minmax(300px, .9fr) minmax(360px, 1.1fr);
+    column-gap: clamp(28px, 4vw, 48px);
+  }
+
+  #howitworksmockup3 .process-visual-wrap {
+    position: sticky;
+    top: var(--process-sticky-top);
+    height: clamp(285px, 34vw, 340px);
+    margin-bottom: clamp(60px, 7vh, 90px);
+  }
+
+  #howitworksmockup3 .process-heading {
+    font-size: clamp(38px, 5vw, 50px);
+  }
+
+  #howitworksmockup3 .process-step {
+    padding-left: 58px;
+  }
+}
+
+@media screen and (max-width: 767px) {
+  #howitworksmockup3 {
+    overflow: visible;
+    --process-step-height: auto;
+  }
+
+  #howitworksmockup3 .process-shell {
+    display: flex;
+    flex-direction: column;
+  }
+
+  #howitworksmockup3 .process-copy {
+    display: contents;
+  }
+
+  #howitworksmockup3 .process-eyebrow,
+  #howitworksmockup3 .process-heading,
+  #howitworksmockup3 .process-lead {
+    order: 1;
+  }
+
+  #howitworksmockup3 .process-visual-wrap {
+    order: 2;
+    display: grid;
+    position: sticky;
+    top: 76px;
+    width: 100%;
+    height: min(58vw, 300px);
+    margin-top: 28px;
+    z-index: 8;
+    background: #061014;
+    margin-bottom: 44px;
+  }
+
+  #howitworksmockup3 .process-list {
+    order: 3;
+    margin-top: 34px;
+  }
+
+  #howitworksmockup3 .screen-card {
+    inset: 8px;
+  }
+
+  #howitworksmockup3 .process-step {
+    min-height: 58vh;
+    padding: 34px 8px 80px 58px;
+  }
+
+  #howitworksmockup3 .process-cta-wrap {
+    margin-top: 72px;
+  }
+}
+
 .custom-footer-menus .custom-footer-menus__fallback-mark {
   border-color: #67b7e8 !important;
 }
